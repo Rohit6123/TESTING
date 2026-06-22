@@ -1,2 +1,2 @@
 # TESTING
-For automation and testing softeares. 
+For automation and testing softwares. 
